@@ -1,7 +1,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="accent-oracle — It listens to four seconds of speech and guesses which accent it heard — on device, with a band on how sure it is." width="100%">
+  <img src="assets/readme/card.svg" alt="accent-oracle: It listens to four seconds of speech and guesses which accent it heard - on device, with a band on how sure it is." width="100%">
 </p>
 <!-- visual:end -->
 <p align="center">
