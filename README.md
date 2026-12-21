@@ -176,6 +176,13 @@ Free, offline, accountless — and staying that way. If it earned its keep:
 
 Nothing is gated behind it: no accounts, no tracking, no network requests.
 
+## Tests
+
+```
+node test-node.js
+23 passed, 0 failed
+```
+
 ## Licence
 
 PolyForm Noncommercial 1.0.0 — see `LICENSE`. It is source-available rather than OSI open

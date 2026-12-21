@@ -1,0 +1,4 @@
+{
+  "$comment": "What is not a page. tools/assets/ holds skeleton fragments - a landing page and a support block - whose links are relative to the site root they are pasted into, not to tools/assets/.",
+  "ignore": ["tools/assets/"]
+}
